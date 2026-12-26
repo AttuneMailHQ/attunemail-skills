@@ -1,35 +1,34 @@
-# AttuneMail
+# AttuneMail for Codex and Claude Code
 
-Ask how to use AttuneMail, get feedback on a design or edit a campaign or workflow email. The `attunemail-email-editor` skill includes 15 [product guides](skills/attunemail-email-editor/references/automations.md). Installation gives the assistant no access to your workspace.
+Get step-by-step AttuneMail help, review a design or change one campaign or workflow draft.
 
-### Ask for help
+[Install the plugin](https://github.com/AttuneMailHQ/attunemail-skills#install-the-skill) · [Connect your assistant](https://github.com/AttuneMailHQ/attunemail-skills#connect-your-assistant) · [Read the skill](skills/attunemail-email-editor/SKILL.md)
 
-No key or email link is needed for general questions. Try either of these.
+## Ask a question
 
-> $attunemail-email-editor How do I import a CSV without mailing anyone who opted out?
+Select `attunemail:attunemail-email-editor` in Codex or start with `/attunemail:attunemail-email-editor` in Claude Code.
 
-> $attunemail-email-editor How can I test a welcome workflow without delivering email?
+> How can I import people from a CSV and respect existing opt-outs?
 
-The assistant can explain where to go, what to check and how to resolve common problems. It cannot see your workspace, usage or delivery history from these guides.
-
-Install from the AttuneMail catalog in Claude Code.
-
-```text
-/plugin install attunemail --marketplace AttuneMailHQ/attunemail-skills
-```
-
-## Set up the connection
-
-Use a compatible MCP client with the [AttuneMail endpoint](https://www.attunemail.com/docs/api-reference) at `https://www.attunemail.com/v1/mcp`. Save a dedicated API key with **Edit email content** permission in the client's connection settings. Keep the key out of chat. The skill uses only `get_email` and `update_email`.
+The skill uses [15 product guides](skills/attunemail-email-editor/SKILL.md#product-help) and links to the relevant steps. It can answer general questions without reading your workspace.
 
 ## Edit one email
 
-The standalone skill is named `attunemail-email-editor`. In Codex and Claude Code, the plugin lists it as `attunemail:attunemail-email-editor`. If your assistant asks you to choose a skill, select the name that matches your installation. In Claude Code you can start with `/attunemail:attunemail-email-editor`.
+For linked drafts, [connect AttuneMail](https://www.attunemail.com/docs/api-reference#edit-email) over Streamable HTTP at `https://www.attunemail.com/v1/mcp`. Store a dedicated **Edit email content** key in your assistant’s secure settings. Keep it out of chat. Check that `get_email` and `update_email` are available.
 
-1. In a campaign draft, open **Message**. For a paused campaign, choose **Duplicate as draft** first. For a workflow, choose **Edit workflow**, select the step and choose **Edit email**.
-2. Select **Edit with your AI**, choose your connection, describe the request and choose **Copy prompt**. Paste it into the connected assistant. You can also choose **Copy email link** and type your own request.
-3. Ask for feedback to get suggestions without saving. Ask for a change to save the draft and verify the result. A subject edit keeps the design. A changed body becomes HTML. Review your draft in AttuneMail. Only **Update workflow** applies changes to new arrivals. The skill never sends, schedules or publishes.
+- **Campaigns → your draft → Message**. For a paused campaign, choose **Duplicate as draft** first.
+- **Workflows → your event workflow → Edit workflow**. Select the email step and choose **Edit email**.
 
-Without a connection, provide the HTML you want to share and ask for revised HTML to review. The assistant cannot save those changes for you.
+Choose **Edit with your AI**, select the connection and describe your request. Select **Copy prompt** and paste it into the assistant. Or choose **Copy email link** and add your request in chat.
 
-[Download and installation options](https://github.com/AttuneMailHQ/attunemail-skills#email-editor)
+**Ask for feedback** to get suggestions in chat without saving.
+
+> Which part of this design is hardest to read on mobile? Suggest two fixes.
+
+**Ask for an edit** to save and verify the linked draft. A subject change preserves the design. Replacing the body switches it to HTML.
+
+> Shorten the subject and keep the deadline. Leave the rest of the email alone.
+
+Review saved edits in AttuneMail. The skill never sends, schedules or publishes. For a live workflow, changes stay in the draft until **Update workflow**. People already enrolled keep their original sequence.
+
+Without a connection, choose **Copy instructions** and supply the HTML you want to share. You can review the returned HTML and paste it back yourself.
