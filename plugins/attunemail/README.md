@@ -14,6 +14,8 @@ Use a compatible MCP client with the [AttuneMail endpoint](https://www.attunemai
 
 ## Edit one email
 
+The standalone skill is named `attunemail-email-editor`. In Codex and Claude Code, the plugin lists it as `attunemail:attunemail-email-editor`. If your assistant asks you to choose a skill, select the name that matches your installation. In Claude Code you can start with `/attunemail:attunemail-email-editor`.
+
 1. Open **Message** in a campaign draft or open an email in the workflow editor. Select **Edit with your AI → Copy email link**.
 2. Paste the link and describe the change. For example, ask the assistant to shorten the opening and preserve the call to action.
 3. Ask the assistant to save and verify the draft. Review it in AttuneMail. Only **Update workflow** applies workflow changes. This skill never sends, schedules or publishes.

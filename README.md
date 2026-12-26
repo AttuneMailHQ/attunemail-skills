@@ -33,6 +33,8 @@ npx skills add AttuneMailHQ/attunemail-skills --skill attunemail-email-editor
 
 ### Edit a draft
 
+The standalone skill is named `attunemail-email-editor`. In Codex and Claude Code, the plugin lists it as `attunemail:attunemail-email-editor`. If your assistant asks you to choose a skill, select the name that matches your installation. In Claude Code you can start with `/attunemail:attunemail-email-editor`.
+
 1. For direct edits, connect a compatible MCP client to `https://www.attunemail.com/v1/mcp` over Streamable HTTP. Use a dedicated key with **Edit email content** permission. Configure the key in the client's secure connection settings. Keep keys out of prompts. Only `get_email` and `update_email` are needed. [Connection guide](https://www.attunemail.com/docs/api-reference)
 2. In a campaign draft, open **Message → Edit with your AI**. For a paused campaign, choose **Duplicate as draft** first. For an automation, start editing the workflow and open the email step. Choose **Edit with your AI → Copy email link**.
 3. Paste the link with a request like the one below. The assistant checks the linked draft, saves the requested edit and reads it back. Review the result in AttuneMail. Workflow edits stay in the draft until you update the workflow. The skill never sends, schedules or publishes.
