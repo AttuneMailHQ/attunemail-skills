@@ -1,0 +1,10 @@
+{
+  "name": "attunemail",
+  "version": "1.0.0",
+  "description": "Edit a single AttuneMail campaign or workflow email draft from its link. Review the saved changes without sending or publishing.",
+  "author": {
+    "name": "AttuneMail"
+  },
+  "homepage": "https://www.attunemail.com",
+  "repository": "https://github.com/AttuneMailHQ/attunemail-skills"
+}

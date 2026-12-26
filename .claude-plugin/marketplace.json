@@ -1,0 +1,16 @@
+{
+  "name": "attunemail-hq",
+  "owner": {
+    "name": "AttuneMail"
+  },
+  "plugins": [
+    {
+      "name": "attunemail",
+      "source": "./plugins/attunemail",
+      "description": "Edit a single AttuneMail campaign or workflow email draft from its link. Review the saved changes without sending or publishing."
+    }
+  ],
+  "metadata": {
+    "description": "Install the AttuneMail email editor for campaign and workflow drafts."
+  }
+}
