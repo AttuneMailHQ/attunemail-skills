@@ -1,16 +1,19 @@
 # AttuneMail for Codex and Claude Code
 
-Get step-by-step AttuneMail help, review a design or change one campaign or workflow draft.
+Ask about contacts, campaigns, workflows, inbox, CRM, integrations and billing. You can also review a design or edit one campaign or workflow draft.
 
-[Install the plugin](https://github.com/AttuneMailHQ/attunemail-skills#install-the-skill) · [Connect your assistant](https://github.com/AttuneMailHQ/attunemail-skills#connect-your-assistant) · [Read the skill](skills/attunemail-email-editor/SKILL.md)
+[Install AttuneMail](https://github.com/AttuneMailHQ/attunemail-skills#install-the-skill) · [Explore 15 product guides](skills/attunemail-email-editor/SKILL.md#product-help) · [Connect your assistant](https://github.com/AttuneMailHQ/attunemail-skills#connect-your-assistant)
 
-## Ask a question
+## Ask about AttuneMail
 
-Select `attunemail:attunemail-email-editor` in Codex or start with `/attunemail:attunemail-email-editor` in Claude Code.
+Select `attunemail:attunemail-email-editor` in Codex or start with `/attunemail:attunemail-email-editor` in Claude Code. Ask a question in your own words.
 
-> How can I import people from a CSV and respect existing opt-outs?
+- How do I import contacts while respecting earlier opt-outs?
+- Where do I assign incoming conversations to my team?
+- How can I see why someone didn’t enter my workflow?
+- What should I check if a deal is missing from a report?
 
-The skill uses [15 product guides](skills/attunemail-email-editor/SKILL.md#product-help) and links to the relevant steps. It can answer general questions without reading your workspace.
+No workspace connection is needed for product help. When browsing is available, the skill checks the relevant public docs first and links to the steps. If browsing is unavailable, it uses the packaged guides. Update the plugin to refresh offline copies and get changes to the skill itself.
 
 ## Edit one email
 

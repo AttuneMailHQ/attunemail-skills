@@ -1,7 +1,7 @@
 {
   "name": "attunemail",
-  "version": "1.1.1",
-  "description": "Get step-by-step AttuneMail help, ask for design feedback or edit one campaign or workflow email. Only a requested edit changes the draft.",
+  "version": "1.2.0",
+  "description": "Get AttuneMail help for contacts, campaigns, workflows, inbox, CRM and billing. Consult public docs when available, or review and edit a linked email draft on request.",
   "author": {
     "name": "AttuneMail"
   },
@@ -10,15 +10,15 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "AttuneMail",
-    "shortDescription": "Get product help and design emails",
-    "longDescription": "Get step-by-step AttuneMail help, ask for design feedback or edit one campaign or workflow email. Only a requested edit changes the draft.",
+    "shortDescription": "Ask about AttuneMail and edit drafts",
+    "longDescription": "Get AttuneMail help for contacts, campaigns, workflows, inbox, CRM and billing. Consult public docs when available, or review and edit a linked email draft on request.",
     "developerName": "AttuneMail",
     "category": "Productivity",
     "websiteURL": "https://www.attunemail.com",
     "defaultPrompt": [
       "How do I import contacts into AttuneMail and respect earlier opt-outs?",
-      "Review the linked AttuneMail draft for mobile readability. Suggest improvements without saving.",
-      "Restyle this AttuneMail draft with our brand colors. Keep all links, wording and personalization. Save the draft."
+      "How do I assign incoming support conversations when a teammate is away?",
+      "Review the linked AttuneMail draft for mobile readability. Suggest improvements without saving."
     ],
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/icon.png"

@@ -1,48 +1,41 @@
 <img align="right" src="plugins/attunemail/assets/icon.png" width="42" height="42" alt="">
 
-# AttuneMail skills
+# AttuneMail for AI assistants
 
-Ask your AI assistant how to use AttuneMail, [edit a campaign or workflow email](#edit-a-draft) or [prepare a support handoff](#attunemail-support-handoff).
+[AttuneMail](https://www.attunemail.com) brings customer profiles, email campaigns, automated workflows, sales and support into one workspace. Use your AI assistant to learn the product and get help with everyday tasks.
 
-## Email editor
+**[Download the AttuneMail skill (ZIP)](https://raw.githubusercontent.com/AttuneMailHQ/attunemail-skills/main/downloads/attunemail-email-editor.zip)** · [Install](#install-the-skill) · [Product guides](plugins/attunemail/skills/attunemail-email-editor/SKILL.md#product-help)
 
-**[Download the email skill (ZIP)](https://raw.githubusercontent.com/AttuneMailHQ/attunemail-skills/main/downloads/attunemail-email-editor.zip)** · [Install in your assistant](#install-the-skill) · [Connect to AttuneMail](#connect-your-assistant)
+- **Product knowledge** — 15 guides covering contacts, campaigns, workflows, inbox, CRM, integrations, billing and troubleshooting.
+- **[Email editing](#email-editor)** — Review a design or update one campaign or workflow draft. You stay in control of sending and publishing.
+- **[Support handoffs](#attunemail-support-handoff)** — Give a teammate a short summary of a customer’s request, open tasks and next step.
 
-The skill draws on [15 product guides](plugins/attunemail/skills/attunemail-email-editor/SKILL.md#product-help). Once installed, try this prompt. **No key or email link needed.**
+## Ask about AttuneMail
 
-```text
-$attunemail-email-editor
-How do I test my welcome workflow
-without sending an email?
-```
+[Install the skill](#install-the-skill) and ask in your own words. **No API key or workspace connection is needed for product help.**
 
-> Open **Test workflow** on the saved workflow. Choose an event source and a test address, then select **Run without sending → View runs**. If a live workflow has pending edits, [test a separate inactive copy](https://www.attunemail.com/docs/automations#test).
-
-### Edit a draft
-
-[Connect your assistant](#connect-your-assistant) once, then open the email in AttuneMail.
-
-- [**Campaigns → your draft → Message**](https://www.attunemail.com/docs/campaigns#edit-with-ai). If the campaign is paused, choose **Duplicate as draft** and check the copied audience.
-- [**Workflows → your event workflow → Edit workflow**](https://www.attunemail.com/docs/automations#edit-workflow). Select the email step and choose **Edit email**.
-
-1. Choose **Edit with your AI**. Select your connection and fill in **Your request**.
-2. Choose **Copy prompt** and paste it into your assistant. It includes the skill name, request and email link. To write your own prompt in chat, use **Copy email link** and add your request.
-
-| Example request | What happens |
+| Topic | Try asking |
 | --- | --- |
-| “What’s hard to read on a phone? Suggest two fixes.” | You get feedback in chat. Nothing is saved. |
-| “Shorten the subject. Keep the offer and the deadline.” | Only the subject changes. The design stays intact. |
-| “Make this a single column. Keep the copy, links and personalization.” | The body becomes HTML. Ask for advice if you need to keep editable blocks. |
+| [Contacts](https://www.attunemail.com/docs/accounts#permission) | How do I import a CSV and respect earlier opt-outs? |
+| [Campaigns](https://www.attunemail.com/docs/campaigns#subject-test) | How do I compare two subject lines? |
+| [Workflows](https://www.attunemail.com/docs/automations#test) | How do I test my welcome sequence without sending email? |
+| [Inbox](https://www.attunemail.com/docs/conversations#team-inbox) | Who gets new conversations when the duty owner is away? |
+| [CRM](https://www.attunemail.com/docs/deals-tasks#next-step) | How do I assign a follow-up on a deal? |
+| [Integrations](https://www.attunemail.com/docs/integrations#stripe) | How do I connect Stripe billing events? |
+| [Billing](https://www.attunemail.com/docs/settings#usage-billing) | Where can I check my remaining email allowance? |
+| [Troubleshooting](https://www.attunemail.com/docs/testing-events#enrollment-failures) | Why didn’t someone enter my workflow? |
 
-The assistant verifies saved edits. Review the draft in AttuneMail. **Nothing is sent, scheduled or published.**
+The assistant gives you steps and a link to the relevant guide. It can point you to **Settings → Plan & billing**, for example. Your live balance stays private.
 
-For a live workflow, **Update workflow** applies changes to new arrivals. People already enrolled keep their original sequence.
+### How answers stay current
 
-**Working without a connection?** Under **Edit with your AI → Instructions for your assistant**, choose **Copy instructions**. Share only the HTML you want reviewed. For a redesign, ask for the complete HTML, check it, then paste it back in **HTML** mode.
+With browsing enabled, the skill checks the relevant public guide before answering or editing an email. It keeps workspace data out of documentation requests.
 
-### Install the skill
+**Documentation updates don’t require a reinstall.** When browsing is unavailable, the skill uses its bundled guides. Update the plugin or download a new ZIP for changes to the skill itself and its offline copies.
 
-Choose one method. Installing the skill grants no workspace access.
+## Install the skill
+
+Choose one method. The product help and email editing skill appears as `attunemail-email-editor`. Installation grants no workspace access.
 
 - **ChatGPT** — In an eligible workspace, open **Plugins → Skills → Add → Upload from your computer** and select the [ZIP](https://raw.githubusercontent.com/AttuneMailHQ/attunemail-skills/main/downloads/attunemail-email-editor.zip). [ChatGPT instructions](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
 - **Claude** — Open **Plugins → Add → Upload plugin** and select the [ZIP](https://raw.githubusercontent.com/AttuneMailHQ/attunemail-skills/main/downloads/attunemail-email-editor.zip). If you see **Customize**, open **Skills** there. [Claude instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
@@ -83,13 +76,37 @@ Install the standalone skill with the Skills CLI.
 npx skills add AttuneMailHQ/attunemail-skills --skill attunemail-email-editor
 ```
 
-Select `attunemail-email-editor` in your assistant. [Read the skill instructions](plugins/attunemail/skills/attunemail-email-editor/SKILL.md)
+Select `attunemail-email-editor` in your assistant. [Read the instructions](plugins/attunemail/skills/attunemail-email-editor/SKILL.md)
 
 </details>
 
+## Email editor
+
+[Download the skill (ZIP)](https://raw.githubusercontent.com/AttuneMailHQ/attunemail-skills/main/downloads/attunemail-email-editor.zip) · [Install the skill](#install-the-skill) · [Connect your assistant](#connect-your-assistant)
+
+### Edit a draft
+
+- [**Campaigns → your draft → Message**](https://www.attunemail.com/docs/campaigns#edit-with-ai). If the campaign is paused, choose **Duplicate as draft** and check the copied audience.
+- [**Workflows → your event workflow → Edit workflow**](https://www.attunemail.com/docs/automations#edit-workflow). Select the email step and choose **Edit email**.
+
+1. Choose **Edit with your AI**. Select your connection and fill in **Your request**.
+2. Choose **Copy prompt** and paste it into your assistant. It includes the skill name, request and email link. To write your own prompt in chat, use **Copy email link** and add your request.
+
+| Example request | What happens |
+| --- | --- |
+| “What’s hard to read on a phone? Suggest two fixes.” | You get feedback in chat. Nothing is saved. |
+| “Shorten the subject. Keep the offer and the deadline.” | Only the subject changes. The design stays intact. |
+| “Make this a single column. Keep the copy, links and personalization.” | The body becomes HTML. Ask for advice if you need to keep editable blocks. |
+
+The assistant verifies saved edits. Review the draft in AttuneMail. **Nothing is sent, scheduled or published.**
+
+For a live workflow, **Update workflow** applies changes to new arrivals. People already enrolled keep their original sequence.
+
+**Without a connection**, open **Instructions for your assistant → Copy instructions** in the same dialog. Share only the HTML you choose. Review the returned HTML before pasting it back.
+
 ### Connect your assistant
 
-For linked drafts, use a Model Context Protocol (MCP) client that supports Streamable HTTP and API keys.
+To work by link, use a Model Context Protocol (MCP) client that supports Streamable HTTP and API keys.
 
 1. A workspace owner or admin opens **Settings → Connected accounts → API keys and AI agents → Manage API keys**. Choose **Edit email content** and select **Create live key**.
 2. Add this server in the assistant’s MCP settings.
@@ -122,7 +139,8 @@ Turn redacted ticket notes into a four-line summary for a teammate. This separat
 npx skills add AttuneMailHQ/attunemail-skills --skill attunemail-support-handoff
 ```
 
-**Try this fictional example without a connection.**
+<details>
+<summary><strong>Try a fictional handoff without a connection</strong></summary>
 
 ```text
 Use attunemail-support-handoff with these notes only.
@@ -131,13 +149,15 @@ Support has an open task to send instructions by January 3 at 10:00 UTC.
 The customer later said the export worked.
 ```
 
-**What your teammate needs to know**
+**Example handoff**
 
 > **Request** — The ticket notes say the customer needed help exporting a report.<br>
 > **Open work** — Support has a task to send instructions by January 3 at 10:00 UTC.<br>
 > **Verify** — The customer reported success, but the task is still open.<br>
 > **Next step** — Check whether the customer still needs instructions before replying.
 
+</details>
+
 For a live lookup, use a separate **Read** key on the [same MCP server](#connect-your-assistant). Enable only `find_customer` where possible. Provide one exact email address or saved customer ID in an approved workspace and chat. One lookup checks recent activity and open tasks.
 
-[Support skill](skills/attunemail-support-handoff/SKILL.md) · [Support license](skills/attunemail-support-handoff/LICENSE.txt) · [Email skill](plugins/attunemail/skills/attunemail-email-editor/SKILL.md) · [Email skill license](plugins/attunemail/LICENSE) · [Getting started](https://www.attunemail.com/docs/getting-started)
+[Support skill](skills/attunemail-support-handoff/SKILL.md) · [Support license](skills/attunemail-support-handoff/LICENSE.txt) · [AttuneMail skill](plugins/attunemail/skills/attunemail-email-editor/SKILL.md) · [Email skill license](plugins/attunemail/LICENSE) · [Getting started](https://www.attunemail.com/docs/getting-started)

@@ -1,7 +1,7 @@
 {
   "name": "attunemail",
-  "version": "1.1.1",
-  "description": "Get step-by-step AttuneMail help, ask for design feedback or edit one campaign or workflow email. Only a requested edit changes the draft.",
+  "version": "1.2.0",
+  "description": "Get AttuneMail help for contacts, campaigns, workflows, inbox, CRM and billing. Consult public docs when available, or review and edit a linked email draft on request.",
   "author": {
     "name": "AttuneMail"
   },
