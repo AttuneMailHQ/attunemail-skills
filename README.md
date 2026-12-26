@@ -31,7 +31,9 @@ The assistant gives you steps and a link to the relevant guide. It can point you
 
 With browsing enabled, the skill checks the relevant public guide before answering or editing an email. It keeps workspace data out of documentation requests.
 
-**Documentation updates don’t require a reinstall.** When browsing is unavailable, the skill uses its bundled guides. Update the plugin or download a new ZIP for changes to the skill itself and its offline copies.
+**Documentation updates don’t require a reinstall.** If browsing is unavailable, the skill uses the bundled guides. Update the plugin or download a new ZIP to refresh the instructions and offline guides.
+
+The plugin and ZIP use the same [skill instructions](plugins/attunemail/skills/attunemail-email-editor/SKILL.md) in this public GitHub repository.
 
 ## Install the skill
 
@@ -161,3 +163,15 @@ The customer later said the export worked.
 For a live lookup, use a separate **Read** key on the [same MCP server](#connect-your-assistant). Enable only `find_customer` where possible. Provide one exact email address or saved customer ID in an approved workspace and chat. One lookup checks recent activity and open tasks.
 
 [Support skill](skills/attunemail-support-handoff/SKILL.md) · [Support license](skills/attunemail-support-handoff/LICENSE.txt) · [AttuneMail skill](plugins/attunemail/skills/attunemail-email-editor/SKILL.md) · [Email skill license](plugins/attunemail/LICENSE) · [Getting started](https://www.attunemail.com/docs/getting-started)
+
+<details>
+<summary><strong>Maintainers · Build and check the ZIP</strong></summary>
+
+Edit [the skill and offline guides](plugins/attunemail/skills/attunemail-email-editor/SKILL.md#product-help) here. Rebuild the ZIP and include it in the same change. The check verifies each guide’s public URL and compares the files inside the ZIP to the plugin sources.
+
+```sh
+python3 scripts/package_skill.py
+python3 scripts/package_skill.py --check
+```
+
+</details>
