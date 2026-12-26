@@ -4,6 +4,12 @@ Link an opportunity to the right person and company, then assign and track the n
 
 [Open the current guide](https://www.attunemail.com/docs/deals-tasks)
 
+## Check imported deal currency
+
+[Help section](https://www.attunemail.com/docs/deals-tasks#deal-currency)
+
+If a deal shows Confirm currency, check the original amount and currency in your source. Correct the missing currency before using totals. An amount with an unknown currency stays visible on the deal and is excluded from confirmed totals. Different currencies are reported separately.
+
 ## Review the lead queue
 
 [Help section](https://www.attunemail.com/docs/deals-tasks#lead-queue)

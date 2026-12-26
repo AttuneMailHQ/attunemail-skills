@@ -12,6 +12,16 @@ Start with an active support mailbox. Use Manage mailboxes in Inbox to open Conn
 
 Use the Mailbox filter and search by sender or subject. If a message is missing, reset to All and All mailboxes, confirm the workspace, and check the last successful sync. If Sync now is available, use it and then reopen the conversation.
 
+## Set up a team inbox and assign new conversations
+
+[Help section](https://www.attunemail.com/docs/conversations#team-inbox)
+
+Open Inbox → Manage mailboxes. When Gmail or Microsoft 365 is available, select Use as a shared support inbox and enter the team address. Sign in directly to that mailbox with the exact address. Verify the matching sender and domain for replies. A normal relationship connection does not create a shared inbox.
+
+In Inbox, an admin can open Response times → Routing and first response goal. Set the duty owner and target, then choose Save inbox rules. With Duty owner is away selected, new conversations go to Unassigned. Existing assignments stay in place.
+
+For a complaint, open the conversation and choose Review promotions. Check the exact pending promotion and owners before choosing Pause and assign follow-up. This affects one unsent promotion. It cannot opt a customer back in. Attempted messages and active subject tests are excluded.
+
 ## Read a conversation and use its customer context
 
 [Help section](https://www.attunemail.com/docs/conversations#review-reply)

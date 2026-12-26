@@ -36,6 +36,22 @@ Ask for a review to get suggestions without saving. Ask for an edit to save the 
 
 After a save, check the design in the editor. If a change conflicts with your own typing, keep a copy of your work before reloading. Choose Disconnect link when you are done. Campaigns prepared by a recurring rule keep their own edits. The next campaign still starts with the rule’s defaults.
 
+## Use fallback text or conditional sections
+
+[Help section](https://www.attunemail.com/docs/campaigns#personalization-rules)
+
+In a regular campaign draft, open Message → Personalization rules and subject test. Choose Add fallback and enter the exact field name and fallback text. Blank fields use that text without changing the stored contact.
+
+For different text by recipient, choose Add conditional section. Set a unique section name, the field and the value to match. Supply both text choices and insert the displayed placeholder in the email. Choose Save campaign rules and preview a matching and a nonmatching recipient. These rules work without AI.
+
+## Compare two subject lines
+
+[Help section](https://www.attunemail.com/docs/campaigns#subject-test)
+
+In Message → Personalization rules and subject test, select Test two subject lines. The saved subject is A. Enter a different fixed subject for B, recipients per version, duration and a metric. Tracked clicks require engagement tracking. Choose Save campaign rules.
+
+Keep the combined sample smaller than the eligible audience. After scheduling, the remaining recipients wait. The timer begins once both sample groups finish sending. In Report, refresh the results and check for an inconclusive outcome. Confirming a winner queues the remaining recipients. Only confirm when you intend to send.
+
 ## Generate AI sections and optionally review recipients
 
 [Help section](https://www.attunemail.com/docs/campaigns#preview-review)

@@ -54,4 +54,6 @@ If a person is missing, check the workspace, filters, and import result. For a c
 
 Open Customers → Audiences. Choose a manual list when membership is curated or a dynamic audience when the same rules should apply each time. For example, match a company, a role, and subscribed status, then inspect which people qualify. Someone who unsubscribes stops matching a subscribed-only rule. Check campaign eligibility separately before sending.
 
+For a dynamic audience, use Recorded customer event with the exact event name. Test events do not qualify. For clicks, opens or inactivity, enter a whole number of days from 1 to 3650. Inactive for N days excludes newer contacts. Check the resulting audience again before scheduling. A contact who stops matching an activity filter can be excluded before delivery.
+
 For signups collected from a public form or landing page, choose the destination audience when you build the form.

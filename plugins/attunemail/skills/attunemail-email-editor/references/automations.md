@@ -12,6 +12,14 @@ Open Workflows → Create workflow. Choose A customer event for an ordered seque
 
 For example, use a published form submission to begin a welcome workflow. Choose the normalized event and source, set a wait or condition, and define when the customer should exit.
 
+## Branch on one or more events
+
+[Help section](https://www.attunemail.com/docs/automations#branch-events)
+
+In an event workflow, select a condition step and enter the event name. Use Add event for up to four additional names. Choose Match any event or Match all events. Set each outcome to continue, exit, skip or go to a specific later step.
+
+A condition checks the events recorded since the workflow started, at the moment the person reaches that step. Put a wait before it if you want to allow time for a purchase or another event. Check both paths after changing the step order.
+
 ## Edit an email while the workflow runs
 
 [Help section](https://www.attunemail.com/docs/automations#edit-workflow)
