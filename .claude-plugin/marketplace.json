@@ -7,10 +7,10 @@
     {
       "name": "attunemail",
       "source": "./plugins/attunemail",
-      "description": "Edit a single AttuneMail campaign or workflow email draft from its link. Review the saved changes without sending or publishing."
+      "description": "Get step-by-step AttuneMail help, ask for design feedback or edit one campaign or workflow email. Only a requested edit changes the draft."
     }
   ],
   "metadata": {
-    "description": "Install the AttuneMail email editor for campaign and workflow drafts."
+    "description": "AttuneMail product help and email design for campaigns and workflows."
   }
 }

@@ -1,6 +1,16 @@
-# AttuneMail Email Editor
+# AttuneMail
 
-Edit one campaign or workflow email draft with your assistant. The plugin includes the `attunemail-email-editor` skill. It contains no executable scripts and does not connect to your workspace on installation.
+Ask how to use AttuneMail, get feedback on a design or edit a campaign or workflow email. The `attunemail-email-editor` skill includes 15 [product guides](skills/attunemail-email-editor/references/automations.md). Installation gives the assistant no access to your workspace.
+
+### Ask for help
+
+No key or email link is needed for general questions. Try either of these.
+
+> $attunemail-email-editor How do I import a CSV without mailing anyone who opted out?
+
+> $attunemail-email-editor How can I test a welcome workflow without delivering email?
+
+The assistant can explain where to go, what to check and how to resolve common problems. It cannot see your workspace, usage or delivery history from these guides.
 
 Install from the AttuneMail catalog in Claude Code.
 
@@ -16,9 +26,9 @@ Use a compatible MCP client with the [AttuneMail endpoint](https://www.attunemai
 
 The standalone skill is named `attunemail-email-editor`. In Codex and Claude Code, the plugin lists it as `attunemail:attunemail-email-editor`. If your assistant asks you to choose a skill, select the name that matches your installation. In Claude Code you can start with `/attunemail:attunemail-email-editor`.
 
-1. Open **Message** in a campaign draft or open an email in the workflow editor. Select **Edit with your AI → Copy email link**.
-2. Paste the link and describe the change. For example, ask the assistant to shorten the opening and preserve the call to action.
-3. Ask the assistant to save and verify the draft. Review it in AttuneMail. Only **Update workflow** applies workflow changes. This skill never sends, schedules or publishes.
+1. In a campaign draft, open **Message**. For a paused campaign, choose **Duplicate as draft** first. For a workflow, choose **Edit workflow**, select the step and choose **Edit email**.
+2. Select **Edit with your AI**, choose your connection, describe the request and choose **Copy prompt**. Paste it into the connected assistant. You can also choose **Copy email link** and type your own request.
+3. Ask for feedback to get suggestions without saving. Ask for a change to save the draft and verify the result. A subject edit keeps the design. A changed body becomes HTML. Review your draft in AttuneMail. Only **Update workflow** applies changes to new arrivals. The skill never sends, schedules or publishes.
 
 Without a connection, provide the HTML you want to share and ask for revised HTML to review. The assistant cannot save those changes for you.
 
