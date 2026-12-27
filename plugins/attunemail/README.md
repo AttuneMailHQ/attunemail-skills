@@ -1,6 +1,6 @@
 # AttuneMail for Codex and Claude Code
 
-Ask about contacts, campaigns, workflows, inbox, CRM, integrations and billing. You can also review a design or edit one campaign or workflow draft.
+Ask about contacts, campaigns, workflows, inbox, CRM, integrations and billing. You can also plan a migration, review a design or edit one campaign or workflow draft.
 
 [Install AttuneMail](https://github.com/AttuneMailHQ/attunemail-skills#install-the-skill) · [Explore 15 product guides](skills/attunemail-email-editor/SKILL.md#product-help) · [Connect your assistant](https://github.com/AttuneMailHQ/attunemail-skills#connect-your-assistant)
 
@@ -14,6 +14,14 @@ Select `attunemail:attunemail-email-editor` in Codex or start with `/attunemail:
 - What should I check if a deal is missing from a report?
 
 No workspace connection is needed for product help. When browsing is available, the skill checks the relevant public docs first and links to the steps. If browsing is unavailable, it uses the packaged guides. Update the plugin to refresh offline copies and get changes to the skill itself.
+
+## Plan a migration
+
+Tell the assistant which code or connected provider settings it may read. You can also supply redacted exports, screenshots or a description. Keep secrets and personal data out of the request. No AttuneMail key or upload to AttuneMail is needed.
+
+> Review our provider’s welcome sequence and the reminder job in our app. What can we move to AttuneMail? Show me where the rules come from, what events we need and how to test opt-outs, upgrades and messages already queued.
+
+The assistant proposes a first workflow, maps send and skip rules and flags missing evidence. The assessment leaves your code, settings and emails unchanged. [See migration examples](https://github.com/AttuneMailHQ/attunemail-skills#plan-a-migration).
 
 ## Edit one email
 

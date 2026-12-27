@@ -7,6 +7,7 @@
 **[Download the AttuneMail skill (ZIP)](https://raw.githubusercontent.com/AttuneMailHQ/attunemail-skills/main/downloads/attunemail-email-editor.zip)** · [Install](#install-the-skill) · [Product guides](plugins/attunemail/skills/attunemail-email-editor/SKILL.md#product-help)
 
 - **Product knowledge** — 15 guides covering contacts, campaigns, workflows, inbox, CRM, integrations, billing and troubleshooting.
+- **[Migration planning](#plan-a-migration)** — Trace when your current system sends or skips an email and see which rules can move to AttuneMail.
 - **[Email editing](#email-editor)** — Review a design or update one campaign or workflow draft. You stay in control of sending and publishing.
 - **[Support handoffs](#attunemail-support-handoff)** — Give a teammate a short summary of a customer’s request, open tasks and next step.
 
@@ -29,7 +30,7 @@ The assistant gives you steps and a link to the relevant guide. It can point you
 
 ### How answers stay current
 
-With browsing enabled, the skill checks the relevant public guide before answering or editing an email. It keeps workspace data out of documentation requests.
+With browsing enabled, the skill checks the relevant public guide before answering, planning a migration or editing an email. It keeps private data out of documentation requests.
 
 **Documentation updates don’t require a reinstall.** If browsing is unavailable, the skill uses the bundled guides. Update the plugin or download a new ZIP to refresh the instructions and offline guides.
 
@@ -37,7 +38,7 @@ The plugin and ZIP use the same [skill instructions](plugins/attunemail/skills/a
 
 ## Install the skill
 
-Choose one method. The product help and email editing skill appears as `attunemail-email-editor`. Installation grants no workspace access.
+Choose one method. The same skill handles product help, migration planning and email editing. It appears as `attunemail-email-editor`. Installation grants no workspace access.
 
 - **ChatGPT** — In an eligible workspace, open **Plugins → Skills → Add → Upload from your computer** and select the [ZIP](https://raw.githubusercontent.com/AttuneMailHQ/attunemail-skills/main/downloads/attunemail-email-editor.zip). [ChatGPT instructions](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
 - **Claude** — Open **Plugins → Add → Upload plugin** and select the [ZIP](https://raw.githubusercontent.com/AttuneMailHQ/attunemail-skills/main/downloads/attunemail-email-editor.zip). If you see **Customize**, open **Skills** there. [Claude instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
@@ -81,6 +82,22 @@ npx skills add AttuneMailHQ/attunemail-skills --skill attunemail-email-editor
 Select `attunemail-email-editor` in your assistant. [Read the instructions](plugins/attunemail/skills/attunemail-email-editor/SKILL.md)
 
 </details>
+
+## Plan a migration
+
+Use the [AttuneMail AI skill](https://www.attunemail.com/skills) in your assistant to plan a move from another provider or from email logic in your own application. No AttuneMail API key or code upload to AttuneMail is needed.
+
+**Moving from a provider**
+
+> Review our welcome sequence using the Mailchimp settings you can read and these redacted exports. Which contacts can we import, which rules need rebuilding and how do we avoid sending twice to people already in the sequence?
+
+**Moving from a SaaS or on-premises application**
+
+> Trace trial reminders from the scheduled job to the final database check. Show which waits and decisions can move to AttuneMail, what events our app still needs to send and how to test an upgrade just before the reminder.
+
+Choose the repository, files or connected account your assistant may read. Redacted screenshots and descriptions also work. Leave out credentials and personal data. A contact list alone can’t tell the assistant when a sequence stops.
+
+The proposal identifies the source of each rule, recommends a first workflow and highlights any gaps. It covers opt-outs, examples for missing events, send and skip tests, and a switch that accounts for queued messages. The review leaves your code, provider and AttuneMail workspace unchanged.
 
 ## Email editor
 

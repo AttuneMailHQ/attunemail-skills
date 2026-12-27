@@ -7,10 +7,10 @@
     {
       "name": "attunemail",
       "source": "./plugins/attunemail",
-      "description": "Get AttuneMail help for contacts, campaigns, workflows, inbox, CRM and billing. Consult public docs when available, or review and edit a linked email draft on request."
+      "description": "Get AttuneMail product help, plan a migration from another provider or your own code, and review or edit a campaign or workflow draft on request."
     }
   ],
   "metadata": {
-    "description": "AttuneMail product help, troubleshooting and email editing."
+    "description": "AttuneMail product help, migration planning, troubleshooting and email editing."
   }
 }
