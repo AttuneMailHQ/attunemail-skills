@@ -1,0 +1,60 @@
+name: Publish AttuneMail skills
+
+on:
+  push:
+    branches: [main]
+    paths: ['releases/v*.*.*.md']
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    if: github.repository == 'AttuneMailHQ/attunemail-skills' && github.actor == 'AttuneMailHQ'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check release notes, plugin versions and download
+        id: check
+        env:
+          BEFORE: ${{ github.event.before }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd plugins/attunemail
+          version=$(jq -er '.version' .codex-plugin/plugin.json)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          [[ "$(jq -er '.version' .claude-plugin/plugin.json)" == "$version" ]]
+          cd ../..
+          tag="v$version"
+          notes="releases/$tag.md"
+          # Editing earlier notes must never republish a release.
+          added=$(git diff --name-only --diff-filter=A "$BEFORE" "$GITHUB_SHA" -- "$notes")
+          if [[ "$added" != "$notes" ]]; then
+            echo "No new release notes for $tag."
+            exit 0
+          fi
+          [[ -s "$notes" && ! -L "$notes" ]]
+          if git show-ref --verify --quiet "refs/tags/$tag"; then
+            echo "Refusing to replace $tag."
+            exit 1
+          fi
+          python3 -IB scripts/package_skill.py --check
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+
+      - name: Publish the verified package for this commit
+        if: steps.check.outputs.tag != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.check.outputs.tag }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release create "$TAG" downloads/attunemail-email-editor.zip \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "AttuneMail skills $TAG" --notes-file "releases/$TAG.md"
