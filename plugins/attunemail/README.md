@@ -2,7 +2,11 @@
 
 Ask about contacts, campaigns, workflows, inbox, CRM, integrations and billing. You can also plan a migration, review a design or edit one campaign or workflow draft.
 
-[Install AttuneMail](https://github.com/AttuneMailHQ/attunemail-skills#install-the-skill) · [Explore 15 product guides](skills/attunemail-email-editor/SKILL.md#product-help) · [Connect your assistant](https://github.com/AttuneMailHQ/attunemail-skills#connect-your-assistant)
+[Install AttuneMail](https://github.com/AttuneMailHQ/attunemail-skills#install-the-skill) · [Explore 21 product guides](skills/attunemail-email-editor/SKILL.md#product-help) · [Connect your assistant](https://github.com/AttuneMailHQ/attunemail-skills#connect-your-assistant)
+
+## Try a task before connecting
+
+[Explore four examples](https://www.attunemail.com/solutions#try-trial) with fictional data. Ask your assistant what happens when a customer pays before a reminder or when attendance is unknown. You can compare the decision with the guide before signing up. These examples leave your workspace unchanged.
 
 ## Ask about AttuneMail
 

@@ -1,6 +1,6 @@
 {
   "name": "attunemail",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Get AttuneMail product help, plan a migration from another provider or your own code, and review or edit a campaign or workflow draft on request.",
   "author": {
     "name": "AttuneMail"

@@ -48,7 +48,7 @@ Open Workflows → Event sources to check the connection. Open Workflows → Eve
 
 Test workflow checks a saved workflow. It is unavailable while a published workflow has a pending draft or changes are unsaved. To test a new sequence before going live, save it as a separate inactive workflow. Update workflow applies changes for new arrivals and is not a test.
 
-In a new event workflow, select Save draft or Save changes. Open Test workflow. In Dry run, choose an Event source, enter a controlled person’s email and select Run without sending. Choose View runs and open the run.
+In a new event workflow, select Save draft or Save changes. Open Test workflow. In Dry run, choose an Event source, use an existing test contact you control and select Run without sending. The test respects recorded permission. Choose View runs and open the run.
 
 Wait steps remain scheduled. Check the executed steps, condition decision and final status. The email step can be skipped with the reason test_event. Dry runs do not count toward goals or send jobs. Test the branch you expect to continue and the branch you expect to exit.
 

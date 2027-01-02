@@ -45,6 +45,23 @@ Link to the specific public section that supports the answer. Use the guide titl
 - [Source integrations, sync and migration](https://www.attunemail.com/docs/integrations) · [Bundled](references/integrations.md)
 - [Testing events and troubleshooting enrollment](https://www.attunemail.com/docs/testing-events) · [Bundled](references/testing-events.md)
 - [API keys, MCP tools, email HTML, retries and limits](https://www.attunemail.com/docs/api-reference) · [Bundled](references/api-reference.md)
+- [Build, save and preview an email design](https://www.attunemail.com/docs/email-editor) · [Bundled](references/email-editor.md)
+- [Test a trial reminder or recurring workflow from a starter](https://www.attunemail.com/docs/workflow-templates) · [Bundled](references/workflow-templates.md)
+- [Recover a CRM import or plan a cutover](https://www.attunemail.com/docs/crm-sync) · [Bundled](references/crm-sync.md)
+- [Set up deal stages and win chances](https://www.attunemail.com/docs/deal-stages) · [Bundled](references/deal-stages.md)
+- [Connect a shared mailbox and check sender setup](https://www.attunemail.com/docs/shared-inbox-setup) · [Bundled](references/shared-inbox-setup.md)
+- [Test and troubleshoot incoming email rules](https://www.attunemail.com/docs/inbox-workflows) · [Bundled](references/inbox-workflows.md)
+
+### Evaluate a task without connecting a workspace
+
+For an evaluation, explain one decision with fictional data. Start with the visitor’s question. Point to the relevant example, show the expected result and ask which outcome they observed. No credentials, workspace reads, real customer records or changes are needed. Distinguish the browser simulation from a saved draft, a recorded test and an actual delivery. Never claim to have performed an action. The example links below are for the reader. Use the public Docs instructions above for your own lookup.
+
+- [Trial reminders](https://www.attunemail.com/solutions#try-trial). Compare a payment before the decision, a later payment and a cancellation. An upgrade goal needs a separate cancellation exclusion. For a real test, explain the source, existing test contact, permission and scheduled wait in Workflow templates.
+- [Event follow-up](https://www.attunemail.com/solutions#try-events). If attendance is uncertain, hold both follow-ups and check the attendance list. Confirm the audience again in Campaigns.
+- [Personalization](https://www.attunemail.com/solutions#try-personalization). Compare a missing time with an existing booking. A fallback needs to be written and reviewed. Check the actual recipient preview as well as the sample layout.
+- [Campaign reporting](https://www.attunemail.com/solutions#try-reporting). Keep unique clickers and deliveries fixed. Change recorded openers and explain the denominator. Verify bookings separately.
+
+If the visitor wants to continue, point them to Getting started. Distinguish verification, trial activation in Plan & billing and the first completed task. The simulation does not transfer its records to their account. For migration requests follow Plan a migration below.
 
 ### Preserve customer choices
 

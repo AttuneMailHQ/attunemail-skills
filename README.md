@@ -6,10 +6,14 @@
 
 **[Download the AttuneMail skill (ZIP)](https://raw.githubusercontent.com/AttuneMailHQ/attunemail-skills/main/downloads/attunemail-email-editor.zip)** · [Install](#install-the-skill) · [Product guides](plugins/attunemail/skills/attunemail-email-editor/SKILL.md#product-help)
 
-- **Product knowledge** — 15 guides covering contacts, campaigns, workflows, inbox, CRM, integrations, billing and troubleshooting.
+- **Product knowledge** — 21 guides covering contacts, campaigns, workflows, inbox, CRM, integrations, billing and troubleshooting.
 - **[Migration planning](#plan-a-migration)** — Trace when your current system sends or skips an email and see which rules can move to AttuneMail.
 - **[Email editing](#email-editor)** — Review a design or update one campaign or workflow draft. You stay in control of sending and publishing.
 - **[Support handoffs](#attunemail-support-handoff)** — Give a teammate a short summary of a customer’s request, open tasks and next step.
+
+## Try a task before connecting
+
+[Explore four examples](https://www.attunemail.com/solutions#try-trial) with fictional data. Ask your assistant what happens when a customer pays before a reminder or when attendance is unknown. You can compare the decision with the guide before signing up. These examples leave your workspace unchanged.
 
 ## Ask about AttuneMail
 
